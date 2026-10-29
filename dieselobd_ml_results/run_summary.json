@@ -1,0 +1,37 @@
+{
+  "train_rows": 118477,
+  "test_rows": 33838,
+  "sensor_features": [
+    "LOAD_PCT",
+    "ECT",
+    "MAP",
+    "RPM",
+    "VSS",
+    "IAT",
+    "MAF",
+    "FRP",
+    "BARO",
+    "VPWR",
+    "AAT"
+  ],
+  "target_columns": [
+    "P0000",
+    "P0562",
+    "P0113",
+    "P0102",
+    "P0403",
+    "P0404",
+    "P2562",
+    "P0234",
+    "P2015",
+    "P2009",
+    "P0107",
+    "P0069",
+    "P0089",
+    "P0406"
+  ],
+  "best_model_for_descriptive_report": "Random Forest (OvR)",
+  "target_semantics_verified": false,
+  "vehicle_independent_evaluation_verified": false,
+  "random_state": 42
+}

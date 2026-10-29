@@ -1,0 +1,3 @@
+model,exact_match_accuracy,macro_precision,macro_recall,macro_F1,micro_F1,mean_label_balanced_accuracy
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,0.7554439567859554,0.9071355718115272,0.9808517185576457,0.9396070005548589,0.9236522697297026,0.9755896146272447

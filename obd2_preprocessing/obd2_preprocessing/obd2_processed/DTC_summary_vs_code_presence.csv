@@ -1,0 +1,10 @@
+DTC_NUMBER,code_string_missing,code_string_present,All
+<MISSING>,366,6,372
+MIL is OFF0 codes,35214,5850,41064
+MIL is OFF1 codes,2,6069,6071
+MIL is OFF107 codes,2,0,2
+MIL is OFF16 codes,2,0,2
+MIL is OFF65 codes,1,0,1
+MIL is OFF8 codes,1,0,1
+MIL is ON0 codes,1,0,1
+All,35589,11925,47514

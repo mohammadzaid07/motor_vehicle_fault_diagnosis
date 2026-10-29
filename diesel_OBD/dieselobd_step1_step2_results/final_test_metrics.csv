@@ -1,0 +1,2 @@
+model,exact_match_accuracy,macro_precision,macro_recall,macro_F1,micro_F1,mean_label_balanced_accuracy
+Random Forest,0.955671138956203,0.9955364296014834,0.991116295764537,0.9929964065428223,0.9872363019993057,0.9950569759108893
