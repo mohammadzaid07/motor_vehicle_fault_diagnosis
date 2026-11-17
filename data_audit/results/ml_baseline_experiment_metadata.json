@@ -1,0 +1,53 @@
+{
+  "experiment": "Seven observed P-code label-pattern classification",
+  "input_features": [
+    "LOAD_PCT",
+    "ECT",
+    "MAP",
+    "RPM",
+    "VSS",
+    "IAT",
+    "MAF",
+    "FRP",
+    "BARO",
+    "VPWR",
+    "AAT"
+  ],
+  "excluded_columns": [
+    "P0000",
+    "P0562",
+    "P0113",
+    "P0102",
+    "P0403",
+    "P0404",
+    "P2562",
+    "P0234",
+    "P2015",
+    "P2009",
+    "P0107",
+    "P0069",
+    "P0089",
+    "P0406",
+    "Mode"
+  ],
+  "target_definition": "Binary string representing the active P-code columns",
+  "models": [
+    "Dummy (most frequent)",
+    "Logistic Regression",
+    "Random Forest",
+    "RBF-SVM"
+  ],
+  "train_rows": 118477,
+  "test_rows": 33838,
+  "unseen_sensor_vector_test_rows": 32503,
+  "shared_sensor_vector_hash_count": 173,
+  "limitations": [
+    "Target patterns are not confirmed observation-level fault states",
+    "P0000 semantics unresolved",
+    "Mode excluded because its meaning is unresolved",
+    "No vehicle, trip, or session identifiers in MASTER workbooks",
+    "Supplied split has shared sensor vectors",
+    "Unseen sensor-vector evaluation does not establish unseen-vehicle generalization",
+    "No hyperparameter tuning or validation-based model selection in this baseline"
+  ]
+}

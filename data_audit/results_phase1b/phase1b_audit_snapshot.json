@@ -1,0 +1,78 @@
+{
+    "diesel_train_shape": [
+        118477,
+        26
+    ],
+    "diesel_test_shape": [
+        33838,
+        26
+    ],
+    "kaggle_shape": [
+        47514,
+        37
+    ],
+    "diesel_dtc_columns": [
+        "P0000",
+        "P0562",
+        "P0113",
+        "P0102",
+        "P0403",
+        "P0404",
+        "P2562",
+        "P0234",
+        "P2015",
+        "P2009",
+        "P0107",
+        "P0069",
+        "P0089",
+        "P0406"
+    ],
+    "diesel_train_unique_label_combinations": 7,
+    "diesel_test_unique_label_combinations": 7,
+    "diesel_train_identical_target_groups": [
+        [
+            "P0069",
+            "P0089",
+            "P0107"
+        ],
+        [
+            "P0102",
+            "P0113"
+        ],
+        [
+            "P0234",
+            "P0406"
+        ],
+        [
+            "P0403",
+            "P0404",
+            "P2009",
+            "P2015"
+        ]
+    ],
+    "diesel_test_identical_target_groups": [
+        [
+            "P0069",
+            "P0089",
+            "P0107"
+        ],
+        [
+            "P0102",
+            "P0113"
+        ],
+        [
+            "P0234",
+            "P0406"
+        ],
+        [
+            "P0403",
+            "P0404",
+            "P2009",
+            "P2015"
+        ]
+    ],
+    "kaggle_dtc_number_status_counts": {
+        "TEXT_OR_STATUS_NO_PARSED_CODE": 47142,
+        "MISSING": 372
+    }
+}

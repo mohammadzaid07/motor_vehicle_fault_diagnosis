@@ -1,0 +1,24 @@
+{
+  "readme_reviewed": true,
+  "model_py_reviewed": true,
+  "preprocessing_scripts_found": [
+    "MODEL.py"
+  ],
+  "label_assignment_method": "UNKNOWN",
+  "p0000_definition": "UNKNOWN",
+  "mode_definition": "UNKNOWN",
+  "window_generation_method": "UNKNOWN",
+  "do_window_scripts_produce_these_exact_workbooks": "UNKNOWN",
+  "duplicate_origin": "UNKNOWN",
+  "train_test_split_method": "UNKNOWN",
+  "exact_shared_rows_recalculated": 173,
+  "shared_sensor_vectors_recalculated": 173,
+  "conclusions_supported_by_source": [],
+  "remaining_questions": [
+    "How were row-level DTC labels assigned?",
+    "What do P0000 and Mode mean in this dataset?",
+    "Which exact scripts produced MASTER_TRAIN_X.xlsx and MASTER_TEST_X.xlsx?",
+    "Were windows created before or after the train/test split?",
+    "Why do exact rows or sensor vectors occur in both splits?"
+  ]
+}

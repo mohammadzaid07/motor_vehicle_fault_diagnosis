@@ -1,0 +1,2 @@
+model,macro_f1,micro_f1,macro_precision,macro_recall,hamming_loss,subset_accuracy,matched_test_rows,unmatched_test_rows
+Apriori rule predictor,0.5546890874790755,0.5786291605676828,0.39111802098374976,0.9843485034768918,0.22362010588265094,0.23757314262072227,33483,355

@@ -1,0 +1,3 @@
+model,macro_f1,micro_f1,macro_precision,macro_recall,hamming_loss,subset_accuracy
+Random Forest,1.0,1.0,1.0,1.0,0.0,1.0
+Logistic Regression,0.9396070005548589,0.9236522697297026,0.9071355718115272,0.9808517185576457,0.027569451143050063,0.7554439567859554

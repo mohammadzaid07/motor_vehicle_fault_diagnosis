@@ -1,0 +1,111 @@
+{
+  "train_rows": 118477,
+  "test_rows": 33838,
+  "target_columns": [
+    "P0000",
+    "P0562",
+    "P0113",
+    "P0102",
+    "P0403",
+    "P0404",
+    "P2562",
+    "P0234",
+    "P2015",
+    "P2009",
+    "P0107",
+    "P0069",
+    "P0089",
+    "P0406"
+  ],
+  "documented_vehicle_count": 8,
+  "documented_dtc_codes": [
+    "P0069",
+    "P0089",
+    "P0102",
+    "P0107",
+    "P0113",
+    "P0234",
+    "P0403",
+    "P0404",
+    "P0406",
+    "P0562",
+    "P1351",
+    "P2009",
+    "P2015",
+    "P2562"
+  ],
+  "documented_codes_absent_from_master_targets": [
+    "P1351"
+  ],
+  "master_targets_not_in_documented_inventory": [
+    "P0000"
+  ],
+  "observed_pattern_count_train": 7,
+  "observed_pattern_count_test": 7,
+  "pattern_matches": [
+    {
+      "pattern": "00000000000000",
+      "active_codes": "(none)",
+      "match_status": "No direct match",
+      "candidate_vehicle_matches": "",
+      "best_overlap_count": 0,
+      "interpretation": "No documented vehicle inventory has a code in common with this pattern."
+    },
+    {
+      "pattern": "00000000001110",
+      "active_codes": "P0069, P0089, P0107",
+      "match_status": "Exact match",
+      "candidate_vehicle_matches": "Chevrolet Captiva (2011)",
+      "best_overlap_count": 3,
+      "interpretation": "Observed target set matches the documented inventory after excluding codes absent from workbook targets."
+    },
+    {
+      "pattern": "00001100110000",
+      "active_codes": "P0403, P0404, P2009, P2015",
+      "match_status": "Exact match",
+      "candidate_vehicle_matches": "Kia Sportage (2017)",
+      "best_overlap_count": 4,
+      "interpretation": "Observed target set matches the documented inventory after excluding codes absent from workbook targets."
+    },
+    {
+      "pattern": "00110001000001",
+      "active_codes": "P0102, P0113, P0234, P0406",
+      "match_status": "Exact match",
+      "candidate_vehicle_matches": "Peugeot Expert (2014)",
+      "best_overlap_count": 4,
+      "interpretation": "Observed target set matches the documented inventory after excluding codes absent from workbook targets."
+    },
+    {
+      "pattern": "00110010000000",
+      "active_codes": "P0102, P0113, P2562",
+      "match_status": "Exact match",
+      "candidate_vehicle_matches": "Citroen Berlingo (2014)",
+      "best_overlap_count": 3,
+      "interpretation": "Observed target set matches the documented inventory after excluding codes absent from workbook targets."
+    },
+    {
+      "pattern": "01000000000000",
+      "active_codes": "P0562",
+      "match_status": "Exact match",
+      "candidate_vehicle_matches": "Peugeot 2008 (2022)",
+      "best_overlap_count": 1,
+      "interpretation": "Observed target set matches the documented inventory after excluding codes absent from workbook targets."
+    },
+    {
+      "pattern": "10000000000000",
+      "active_codes": "P0000",
+      "match_status": "P0000-only \u2014 unresolved special case",
+      "candidate_vehicle_matches": "",
+      "best_overlap_count": 0,
+      "interpretation": "P0000 is not listed as a vehicle fault in the README inventory; do not assume it means healthy."
+    }
+  ],
+  "limitations": [
+    "MASTER workbooks have no vehicle identifier",
+    "MASTER workbooks have no timestamp/session identifier",
+    "matching patterns do not prove row-to-vehicle assignment",
+    "P0000 semantics remain unresolved",
+    "Mode semantics remain unresolved",
+    "original train/test split procedure remains unresolved"
+  ]
+}

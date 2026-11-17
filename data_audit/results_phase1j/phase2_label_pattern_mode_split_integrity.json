@@ -1,0 +1,52 @@
+{
+  "train_shape": [
+    118477,
+    26
+  ],
+  "test_shape": [
+    33838,
+    26
+  ],
+  "sensor_columns": [
+    "LOAD_PCT",
+    "ECT",
+    "MAP",
+    "RPM",
+    "VSS",
+    "IAT",
+    "MAF",
+    "FRP",
+    "BARO",
+    "VPWR",
+    "AAT"
+  ],
+  "p_code_columns": [
+    "P0000",
+    "P0562",
+    "P0113",
+    "P0102",
+    "P0403",
+    "P0404",
+    "P2562",
+    "P0234",
+    "P2015",
+    "P2009",
+    "P0107",
+    "P0069",
+    "P0089",
+    "P0406"
+  ],
+  "mode_present": true,
+  "distinct_train_label_patterns": 7,
+  "distinct_test_label_patterns": 7,
+  "shared_sensor_vector_hashes": 173,
+  "sensor_vectors_with_conflicting_patterns": 0,
+  "identifier_like_columns": [],
+  "interpretations_not_established": [
+    "P0000 semantics",
+    "Mode semantics",
+    "row-level versus vehicle-level DTC label assignment",
+    "original train/test split method",
+    "whether shared sensor vectors are legitimate repeated observations"
+  ]
+}

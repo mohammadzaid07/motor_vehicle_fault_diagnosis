@@ -1,0 +1,11 @@
+Question,Finding,Evidence_reference
+DieselOBD: what does one row represent?,UNKNOWN,
+DieselOBD: how were DTC labels assigned?,UNKNOWN,
+"DieselOBD: were DTCs read from ECU, manually recorded, or assigned per vehicle?",UNKNOWN,
+"DieselOBD: what do Mode values 0, 1, and 2 mean?",UNKNOWN,
+DieselOBD: how were train and test files split?,UNKNOWN,
+DieselOBD: why are several DTC target columns exactly identical?,UNKNOWN,
+DieselOBD: what does P0000 mean in this dataset?,UNKNOWN,
+"Kaggle: what does each row represent (poll, trip, or other unit)?",UNKNOWN,
+Kaggle: are P0133/C0300 confirmed codes or text extracted from a field?,UNKNOWN,
+Kaggle: does the source define trip/session boundaries?,UNKNOWN,

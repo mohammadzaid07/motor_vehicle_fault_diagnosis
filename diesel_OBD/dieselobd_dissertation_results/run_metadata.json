@@ -1,0 +1,50 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "device": "cuda",
+  "cuda_available": true,
+  "train_shape": [
+    118477,
+    26
+  ],
+  "test_shape": [
+    33838,
+    26
+  ],
+  "sensor_features": [
+    "LOAD_PCT",
+    "ECT",
+    "MAP",
+    "RPM",
+    "VSS",
+    "IAT",
+    "MAF",
+    "FRP",
+    "BARO",
+    "VPWR",
+    "AAT"
+  ],
+  "dtc_targets": [
+    "P0000",
+    "P0562",
+    "P0113",
+    "P0102",
+    "P0403",
+    "P0404",
+    "P2562",
+    "P0234",
+    "P2015",
+    "P2009",
+    "P0107",
+    "P0069",
+    "P0089",
+    "P0406"
+  ],
+  "selected_model_by_validation_macro_f1": "Random Forest",
+  "random_state": 42,
+  "validation_fraction": 0.2,
+  "apriori_min_support": 0.01,
+  "apriori_min_confidence": 0.6,
+  "apriori_max_itemset_length": 3
+}

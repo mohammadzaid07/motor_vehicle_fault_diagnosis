@@ -1,0 +1,18 @@
+{
+  "primary_dataset": "PENDING",
+  "primary_dataset_reason": "",
+  "secondary_dataset_role": "",
+  "prediction_task": "Predict supplied DTC label(s) from sensor readings (provisional)",
+  "target_definition_verified": false,
+  "label_provenance_verified": false,
+  "meaning_of_Mode_verified": false,
+  "duplicate_origin_understood": false,
+  "unseen_vehicle_generalization_claim_allowed": false,
+  "open_questions": [
+    "Verify whether DieselOBD labels are row-level or vehicle-level.",
+    "Verify the meaning of P0000.",
+    "Verify the meaning of Mode.",
+    "Investigate the origin of the high DieselOBD duplicate rate.",
+    "Verify Kaggle DTC field semantics and coverage."
+  ]
+}

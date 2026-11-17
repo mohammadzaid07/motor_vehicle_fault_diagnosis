@@ -1,0 +1,15 @@
+{
+  "p0000_meaning_verified": false,
+  "mode_meaning_verified": false,
+  "labels_are_row_level_verified": false,
+  "labels_are_vehicle_level_verified": false,
+  "duplicate_origin_understood": false,
+  "source_code_reviewed": false,
+  "train_test_overlap_interpreted": false,
+  "notes": [
+    "Write what the README/source code explicitly says.",
+    "Write what the data patterns suggest, separately.",
+    "List anything that remains unknown."
+  ],
+  "decision": "PENDING"
+}

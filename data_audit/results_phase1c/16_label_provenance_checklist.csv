@@ -1,0 +1,8 @@
+Question,Finding
+What does one row represent?,UNKNOWN
+"Are DTC labels assigned per observation, recording, or vehicle?",UNKNOWN
+Were codes read from ECU or manually documented?,UNKNOWN
+What does Mode mean?,UNKNOWN
+How were train and test files split?,UNKNOWN
+Why are multiple DTC target columns identical?,UNKNOWN
+What does P0000 mean in this dataset?,UNKNOWN

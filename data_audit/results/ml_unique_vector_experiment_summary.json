@@ -1,0 +1,119 @@
+{
+  "experiment": "Unique sensor-vector seven-pattern classification",
+  "input_features": [
+    "LOAD_PCT",
+    "ECT",
+    "MAP",
+    "RPM",
+    "VSS",
+    "IAT",
+    "MAF",
+    "FRP",
+    "BARO",
+    "VPWR",
+    "AAT"
+  ],
+  "excluded_columns": [
+    "P0000",
+    "P0562",
+    "P0113",
+    "P0102",
+    "P0403",
+    "P0404",
+    "P2562",
+    "P0234",
+    "P2015",
+    "P2009",
+    "P0107",
+    "P0069",
+    "P0089",
+    "P0406",
+    "Mode"
+  ],
+  "original_train_rows": 118477,
+  "unique_train_vectors": 27820,
+  "original_test_rows": 33838,
+  "unique_test_vectors": 7558,
+  "shared_unique_vector_hashes": 173,
+  "unseen_unique_test_vectors": 7385,
+  "cv_splits": 5,
+  "cv_results": [
+    {
+      "model": "Random Forest",
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "macro_f1_mean": 1.0,
+      "macro_f1_std": 0.0,
+      "weighted_f1_mean": 1.0,
+      "balanced_accuracy_mean": 1.0
+    },
+    {
+      "model": "RBF-SVM",
+      "accuracy_mean": 0.9997843278217111,
+      "accuracy_std": 0.00013449523316942677,
+      "macro_f1_mean": 0.9998461857999612,
+      "macro_f1_std": 9.136438998778709e-05,
+      "weighted_f1_mean": 0.9997843024980344,
+      "balanced_accuracy_mean": 0.9998197905266132
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy_mean": 0.9886772106398276,
+      "accuracy_std": 0.0011195119699782628,
+      "macro_f1_mean": 0.9898321959056757,
+      "macro_f1_std": 0.0010682451806226733,
+      "weighted_f1_mean": 0.9886869401619215,
+      "balanced_accuracy_mean": 0.9912282026773515
+    },
+    {
+      "model": "Dummy (most frequent)",
+      "accuracy_mean": 0.2419841840402588,
+      "accuracy_std": 8.804779808710411e-05,
+      "macro_f1_mean": 0.0556676467782423,
+      "macro_f1_std": 1.630818980799402e-05,
+      "weighted_f1_mean": 0.09429484063282155,
+      "balanced_accuracy_mean": 0.14285714285714285
+    }
+  ],
+  "unique_unseen_test_results": [
+    {
+      "model": "Random Forest",
+      "unseen_unique_test_vectors": 7385,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "balanced_accuracy": 1.0
+    },
+    {
+      "model": "RBF-SVM",
+      "unseen_unique_test_vectors": 7385,
+      "accuracy": 0.9715639810426541,
+      "macro_f1": 0.981880383058211,
+      "weighted_f1": 0.971886640563883,
+      "balanced_accuracy": 0.9857748682104653
+    },
+    {
+      "model": "Logistic Regression",
+      "unseen_unique_test_vectors": 7385,
+      "accuracy": 0.9452945159106296,
+      "macro_f1": 0.9302827259337851,
+      "weighted_f1": 0.9476190634330282,
+      "balanced_accuracy": 0.9690156972238285
+    },
+    {
+      "model": "Dummy (most frequent)",
+      "unseen_unique_test_vectors": 7385,
+      "accuracy": 0.2890995260663507,
+      "macro_f1": 0.06407563025210085,
+      "weighted_f1": 0.12966964036799555,
+      "balanced_accuracy": 0.14285714285714285
+    }
+  ],
+  "limitations": [
+    "No vehicle/session IDs, so unseen-vehicle evaluation is impossible",
+    "Target labels remain unverified observation-level fault labels",
+    "P0000 semantics unresolved",
+    "Mode excluded because semantics unresolved",
+    "Exact duplicate sensor vectors are removed, but near-duplicates remain possible"
+  ]
+}

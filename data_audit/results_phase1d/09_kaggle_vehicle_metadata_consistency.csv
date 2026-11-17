@@ -1,0 +1,15 @@
+VEHICLE_ID,rows,MARK_nunique,MARK_values,MODEL_nunique,MODEL_values,CAR_YEAR_nunique,CAR_YEAR_values,YEAR_nunique,YEAR_values
+car1,13617,1,chevrolet,1,agile,1,2011.0,1,2017.0
+car10,7,1,fiat,1,siena,1,2010.0,1,2017.0
+car11,7485,1,toyota,1,corolla,1,2009.0,2,2017.0
+car12,1866,1,nissan,1,versa,1,2016.0,1,2017.0
+car13,2060,1,citroen,1,c3,1,2013.0,1,2017.0
+car14,180,1,volkswagen,1,voyage,1,2013.0,1,2017.0
+car2,138,1,ford,1,eco_sport,1,2010.0,1,2017.0
+car3,903,1,honda,1,fit,1,2005.0,1,2017.0
+car4,2920,1,renault,1,duster,1,2012.0,1,2017.0
+car5,55,1,,1,,1,,1,2017.0
+car6,6184,1,volkswagen,1,polo,1,2006.0,1,2017.0
+car7,507,1,ford,1,focus,1,2003.0,1,2017.0
+car8,5574,1,fiat,1,palio,1,2012.0,1,2017.0
+car9,6018,1,peugeot,1,208_allure,1,2015.0,1,2017.0

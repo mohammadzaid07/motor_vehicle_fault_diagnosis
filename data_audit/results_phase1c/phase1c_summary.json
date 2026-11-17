@@ -1,0 +1,16 @@
+{
+  "diesel_train_rows": 118477,
+  "diesel_test_rows": 33838,
+  "diesel_target_columns": 14,
+  "train_unique_target_combinations": 7,
+  "test_unique_target_combinations": 7,
+  "train_repeated_sensor_vectors": 16714,
+  "train_conflicting_label_vectors": 0,
+  "test_sensor_vector_overlap_rows": 1335,
+  "test_sensor_vector_overlap_percent": 3.945,
+  "kaggle_vehicle_count": 14,
+  "kaggle_rows_with_parsed_codes": 11743,
+  "kaggle_parsed_code_row_percent": 24.715,
+  "timestamp_min": "2017-07-08 17:54:47.058000+00:00",
+  "timestamp_max": "2017-09-15 12:43:54.979000+00:00"
+}

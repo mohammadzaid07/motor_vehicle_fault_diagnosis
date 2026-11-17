@@ -1,0 +1,24 @@
+{
+  "diesel_train_shape": [
+    118477,
+    26
+  ],
+  "diesel_test_shape": [
+    33838,
+    26
+  ],
+  "diesel_dtc_target_count": 14,
+  "diesel_numeric_sensor_count": 11,
+  "diesel_mode_values": [
+    "0",
+    "2",
+    "1"
+  ],
+  "kaggle_vehicle_count": 14,
+  "kaggle_timestamp_valid_rows": 47514,
+  "kaggle_timestamp_min": "2017-07-08 17:54:47.058000+00:00",
+  "kaggle_timestamp_max": "2017-09-15 12:43:54.979000+00:00",
+  "candidate_session_threshold_seconds": 7200,
+  "candidate_session_count": 189,
+  "warning": "Candidate sessions are inferred from timestamp gaps; not confirmed collection sessions."
+}
