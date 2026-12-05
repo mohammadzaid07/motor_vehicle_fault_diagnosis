@@ -1,0 +1,135 @@
+{
+  "experiment": "NB14 synthetic input and robustness testing",
+  "model": "RandomForestClassifier with 300 trees",
+  "input_features": [
+    "LOAD_PCT",
+    "ECT",
+    "MAP",
+    "RPM",
+    "VSS",
+    "IAT",
+    "MAF",
+    "FRP",
+    "BARO",
+    "VPWR",
+    "AAT"
+  ],
+  "excluded_columns": [
+    "P0000",
+    "P0562",
+    "P0113",
+    "P0102",
+    "P0403",
+    "P0404",
+    "P2562",
+    "P0234",
+    "P2015",
+    "P2009",
+    "P0107",
+    "P0069",
+    "P0089",
+    "P0406",
+    "Mode"
+  ],
+  "original_training_rows": 118477,
+  "unique_training_vectors": 27820,
+  "original_testing_rows": 33838,
+  "unique_test_vectors": 7558,
+  "unique_test_vectors_not_in_training": 7385,
+  "robustness_sample_size": 5000,
+  "baseline_unique_test_metrics": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0
+  },
+  "noise_results": [
+    {
+      "noise_level_percent_of_feature_std": 1,
+      "prediction_stability": 1.0,
+      "prediction_change_rate": 0.0,
+      "number_of_inputs": 5000
+    },
+    {
+      "noise_level_percent_of_feature_std": 3,
+      "prediction_stability": 0.9994,
+      "prediction_change_rate": 0.0006000000000000449,
+      "number_of_inputs": 5000
+    },
+    {
+      "noise_level_percent_of_feature_std": 5,
+      "prediction_stability": 0.997,
+      "prediction_change_rate": 0.0030000000000000027,
+      "number_of_inputs": 5000
+    },
+    {
+      "noise_level_percent_of_feature_std": 10,
+      "prediction_stability": 0.961,
+      "prediction_change_rate": 0.039000000000000035,
+      "number_of_inputs": 5000
+    }
+  ],
+  "feature_sensitivity": [
+    {
+      "feature": "AAT",
+      "prediction_change_rate": 0.2454,
+      "prediction_stability": 0.7545999999999999
+    },
+    {
+      "feature": "VPWR",
+      "prediction_change_rate": 0.1468,
+      "prediction_stability": 0.8532
+    },
+    {
+      "feature": "IAT",
+      "prediction_change_rate": 0.077,
+      "prediction_stability": 0.923
+    },
+    {
+      "feature": "MAP",
+      "prediction_change_rate": 0.0272,
+      "prediction_stability": 0.9728
+    },
+    {
+      "feature": "ECT",
+      "prediction_change_rate": 0.0056,
+      "prediction_stability": 0.9944
+    },
+    {
+      "feature": "BARO",
+      "prediction_change_rate": 0.001,
+      "prediction_stability": 0.999
+    },
+    {
+      "feature": "LOAD_PCT",
+      "prediction_change_rate": 0.0,
+      "prediction_stability": 1.0
+    },
+    {
+      "feature": "MAF",
+      "prediction_change_rate": 0.0,
+      "prediction_stability": 1.0
+    },
+    {
+      "feature": "VSS",
+      "prediction_change_rate": 0.0,
+      "prediction_stability": 1.0
+    },
+    {
+      "feature": "RPM",
+      "prediction_change_rate": 0.0,
+      "prediction_stability": 1.0
+    },
+    {
+      "feature": "FRP",
+      "prediction_change_rate": 0.0,
+      "prediction_stability": 1.0
+    }
+  ],
+  "interpretation_limitations": [
+    "No synthetic input has independently verified DTC ground truth",
+    "Prediction stability is not diagnostic accuracy",
+    "No vehicle/session identifiers are available for unseen-vehicle evaluation",
+    "Median replacement is a sensitivity intervention, not a causal explanation",
+    "Noise ranges are based on training feature standard deviations and observed min/max values"
+  ]
+}

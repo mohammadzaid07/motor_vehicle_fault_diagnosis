@@ -1,0 +1,3 @@
+split,rows,exact_duplicate_full_rows,full_row_duplicate_percent,duplicate_sensor_vectors,sensor_vector_duplicate_percent,unique_sensor_vectors
+Train,118477,90657,76.51864918929412,90657,76.51864918929412,27820
+Test,33838,26280,77.66416454873219,26280,77.66416454873219,7558

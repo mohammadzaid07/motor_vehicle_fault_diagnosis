@@ -1,0 +1,66 @@
+{
+  "experiment": "NB15 SHAP explainability",
+  "model": "RandomForestClassifier with 300 trees",
+  "input_features": [
+    "LOAD_PCT",
+    "ECT",
+    "MAP",
+    "RPM",
+    "VSS",
+    "IAT",
+    "MAF",
+    "FRP",
+    "BARO",
+    "VPWR",
+    "AAT"
+  ],
+  "dtc_target_columns": [
+    "P0000",
+    "P0562",
+    "P0113",
+    "P0102",
+    "P0403",
+    "P0404",
+    "P2562",
+    "P0234",
+    "P2015",
+    "P2009",
+    "P0107",
+    "P0069",
+    "P0089",
+    "P0406"
+  ],
+  "original_training_rows": 118477,
+  "unique_training_vectors": 27820,
+  "unique_test_vectors": 7558,
+  "unique_test_vectors_not_in_training": 7385,
+  "shap_explanation_sample_size": 1000,
+  "baseline_metrics_on_unique_nonoverlapping_test": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "unique_train_vectors": 27820,
+    "unique_unseen_test_vectors": 7385
+  },
+  "selected_predicted_class_for_class_specific_analysis": "10000000000000",
+  "global_shap_feature_ranking": [
+    "AAT",
+    "VPWR",
+    "IAT",
+    "MAP",
+    "ECT",
+    "RPM",
+    "BARO",
+    "VSS",
+    "FRP",
+    "LOAD_PCT",
+    "MAF"
+  ],
+  "limitations": [
+    "SHAP explains the fitted model, not physical causation.",
+    "Dataset labels are not independently verified vehicle diagnoses.",
+    "No vehicle/session identifiers are available for unseen-vehicle evaluation.",
+    "SHAP results are calculated on a reproducible sample of held-out unique sensor vectors.",
+    "Global and class-specific importance depend on the selected data distribution and model."
+  ]
+}

@@ -1,0 +1,12 @@
+feature,prediction_change_rate,prediction_stability
+AAT,0.2454,0.7545999999999999
+VPWR,0.1468,0.8532
+IAT,0.077,0.923
+MAP,0.0272,0.9728
+ECT,0.0056,0.9944
+BARO,0.001,0.999
+LOAD_PCT,0.0,1.0
+MAF,0.0,1.0
+VSS,0.0,1.0
+RPM,0.0,1.0
+FRP,0.0,1.0

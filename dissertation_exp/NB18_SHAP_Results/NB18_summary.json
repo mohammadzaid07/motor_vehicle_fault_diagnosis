@@ -1,0 +1,39 @@
+{
+  "experiment": "NB18 SHAP explainability for DieselOBD Random Forest",
+  "model": "RandomForestClassifier(n_estimators=300, random_state=42)",
+  "features": [
+    "LOAD_PCT",
+    "ECT",
+    "MAP",
+    "RPM",
+    "VSS",
+    "IAT",
+    "MAF",
+    "FRP",
+    "BARO",
+    "VPWR",
+    "AAT"
+  ],
+  "target": "Seven observed patterns formed from 14 binary DTC columns",
+  "unique_train_vectors": 27820,
+  "unseen_unique_test_vectors": 7385,
+  "exact_train_test_overlap_removed": 173,
+  "shap_sample_size": 1000,
+  "shap_computation_seconds": 13.671956539154053,
+  "test_accuracy": 1.0,
+  "test_macro_f1": 1.0,
+  "top_five_global_shap_features": [
+    "AAT",
+    "VPWR",
+    "IAT",
+    "MAP",
+    "ECT"
+  ],
+  "limitations": [
+    "DTC patterns are dataset labels, not verified physical component failures.",
+    "Vehicle/session identifiers are unavailable; unseen-vehicle generalisation is not tested.",
+    "SHAP explains model behaviour and does not establish causality.",
+    "Exact overlap removal does not rule out near-duplicate or recording-level dependencies.",
+    "P0000 semantics remain unresolved; Mode excluded because its meaning remains unresolved."
+  ]
+}

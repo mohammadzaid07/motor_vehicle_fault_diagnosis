@@ -1,0 +1,6 @@
+Check,Result
+Exact generated_synthetic_data.csv available,False
+All eight named input features available,True
+Rows with parsed DTC labels (%),25.1
+Vehicles with parsed DTC labels,3
+Decision,"NOT SUITABLE for a strong general DTC classifier comparison in its current form. Labels are sparse and/or concentrated in very few vehicles. Obtain the exact 9,154-row/generated_synthetic_data.csv or select a better-labelled dataset."

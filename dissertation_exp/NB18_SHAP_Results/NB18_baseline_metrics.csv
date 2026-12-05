@@ -1,0 +1,2 @@
+model,train_samples,test_samples,train_accuracy,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_weighted_f1,test_balanced_accuracy,fit_time_seconds
+Random Forest,27820,7385,1.0,1.0,1.0,1.0,1.0,1.0,1.0,2.820849657058716

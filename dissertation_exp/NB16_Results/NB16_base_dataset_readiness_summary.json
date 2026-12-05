@@ -1,0 +1,16 @@
+{
+  "available_workbook": "D:\\Documents\\Academic\\M.Tech AMU 2025-2027\\Sem 3\\Dissertation\\Code\\my_code\\dissertation_exp\\exp1_14drivers_14cars_dailyRoutes.xlsx",
+  "available_shape": [
+    47514,
+    33
+  ],
+  "paper_pre_ctgan_rows": 9154,
+  "paper_post_ctgan_rows": 35742,
+  "exact_repository_csv_found": false,
+  "expected_features_missing": [],
+  "rows_with_parsed_dtc": 11925,
+  "label_coverage_percent": 25.1,
+  "distinct_dtc_tokens": 16,
+  "vehicles_with_parsed_dtc": 3,
+  "decision": "NOT SUITABLE for a strong general DTC classifier comparison in its current form. Labels are sparse and/or concentrated in very few vehicles. Obtain the exact 9,154-row/generated_synthetic_data.csv or select a better-labelled dataset."
+}

@@ -1,0 +1,5 @@
+noise_level_percent_of_feature_std,prediction_stability,prediction_change_rate,number_of_inputs
+1,1.0,0.0,5000
+3,0.9994,0.0006000000000000449,5000
+5,0.997,0.0030000000000000027,5000
+10,0.961,0.039000000000000035,5000
